@@ -1,14 +1,20 @@
 <!-- ============================================================
-     N. Masthan Valli · GitHub Profile README
+     N. Masthan Valli · GitHub Profile README (v3)
      Search for "TODO" to find the spots you need to fill in.
      ============================================================ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=N.%20Masthan%20Valli&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Flutter%20Developer%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=60&descSize=18&descColor=a78bfa"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=N.%20Masthan%20Valli&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Flutter%20Developer%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=60&descSize=18&descColor=a78bfa"/>
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="44" alt="waving hand"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="44" alt="rocket"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="44" alt="robot"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f1/512.gif" width="44" alt="phone"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="44" alt="sparkles"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Building+real+products+from+college+%F0%9F%9A%80;Flutter+%7C+React+%7C+Next.js+%7C+Supabase;AI+Engineering+%E2%80%94+RAG%2C+Agents%2C+LLMs;Freelance+Dev+%7C+SaaS+Founder+%7C+Content+Creator;Build.+Learn.+Ship.+Repeat." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=800&height=50&lines=Hi%2C+I'm+Masthan+%F0%9F%91%8B;Building+real+products+from+college+%F0%9F%9A%80;Flutter+%7C+React+%7C+Next.js+%7C+Supabase;AI+Engineering+%E2%80%94+RAG%2C+Agents%2C+LLMs;Open-source+builder%3A+OpenBeat+%F0%9F%8E%B5;Freelance+Dev+%7C+SaaS+Founder+%7C+Content+Creator;Build.+Learn.+Ship.+Repeat." alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -18,9 +24,16 @@
 ![Stars](https://img.shields.io/github/stars/Masthan008?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29)
 ![Status](https://img.shields.io/badge/STATUS-OPEN%20FOR%20FREELANCE-22c55e?style=for-the-badge&labelColor=0f0c29)
 
+<br/>
+
+<a href="#-connect"><img src="https://img.shields.io/badge/%F0%9F%93%A1%20Hire%20Me-7c3aed?style=for-the-badge&labelColor=0f0c29"/></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Projects-302b63?style=for-the-badge&labelColor=0f0c29"/></a>
+<a href="#-stack"><img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F%20Stack-302b63?style=for-the-badge&labelColor=0f0c29"/></a>
+<a href="#-content"><img src="https://img.shields.io/badge/%F0%9F%8E%A5%20Content-302b63?style=for-the-badge&labelColor=0f0c29"/></a>
+
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 👨‍💻 `~/about`
 
@@ -35,6 +48,7 @@ const masthan = {
   role     : "AI Engineer Trainee @ Superlink IT Services",
   degree   : "B.Tech CSE (Cyber Security) — RGMCET Nandyal",
   focus    : ["Flutter", "Full-Stack", "AI Products", "SaaS"],
+  openSource: "OpenBeat — free music app, no ads",
   content  : "PixelMind Studio (@pixelmind.studio)",
   openTo   : ["Freelance Flutter / Full-Stack", "AI product work"],
   motto    : "Build. Learn. Ship. Repeat. 🚀",
@@ -46,15 +60,36 @@ const masthan = {
 
 - 🤖 Building AI products: **RAG, agents, LLM apps**
 - 📱 Shipping **Flutter** apps end to end
+- 🎵 Maintaining **OpenBeat**, a free open-source music app
+- 🏥 Building a **hospital management system** (web + mobile) at my internship
 - 🔐 Studying **Cyber Security**, bringing a security mindset to what I build
 - 🎥 Sharing the journey on Instagram as **PixelMind Studio**
-- 🤝 Open to freelance projects, say hello below
 
 </td>
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
+
+## 🔄 `~/how-i-work`
+
+```mermaid
+flowchart LR
+    A([💡 Idea]) --> B[🧩 PRD & Design]
+    B --> C[📱 Build<br/>Flutter / Next.js]
+    C --> D[🤖 Add AI<br/>RAG · Agents]
+    D --> E[🚀 Ship]
+    E --> F[🎥 Share on<br/>PixelMind Studio]
+    F -.feedback.-> A
+    style A fill:#302b63,stroke:#a78bfa,color:#fff
+    style B fill:#302b63,stroke:#a78bfa,color:#fff
+    style C fill:#302b63,stroke:#a78bfa,color:#fff
+    style D fill:#302b63,stroke:#a78bfa,color:#fff
+    style E fill:#7c3aed,stroke:#a78bfa,color:#fff
+    style F fill:#302b63,stroke:#a78bfa,color:#fff
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 🛠️ `~/stack`
 
@@ -62,7 +97,7 @@ const masthan = {
 
 **Mobile & Frontend**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,tailwind&theme=dark" alt="Mobile and frontend"/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,tailwind,figma&theme=dark" alt="Mobile and frontend"/>
 
 **Backend & Databases**
 
@@ -75,19 +110,40 @@ const masthan = {
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![NVIDIA NIM](https://img.shields.io/badge/NVIDIA%20NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 **DevOps & Cloud (Learning)**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,git&theme=dark" alt="DevOps and cloud"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,jenkins,vercel,git&theme=dark" alt="DevOps and cloud"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 🚀 `~/projects`
 
+<div align="center">
+
+<a href="https://github.com/Masthan008/OpenBeat">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Masthan008&repo=OpenBeat&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9&border_radius=12"/>
+</a>
+
+</div>
+
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🎵 OpenBeat &nbsp;![Open Source](https://img.shields.io/badge/OPEN%20SOURCE-22c55e?style=flat-square)
+![Music](https://img.shields.io/badge/Music%20App-7c3aed?style=flat-square)
+![No Ads](https://img.shields.io/badge/No%20Ads-0f0c29?style=flat-square)
+![No Subscription](https://img.shields.io/badge/No%20Subscription-0f0c29?style=flat-square)
+
+A free, open-source music app with **no ads and no subscription**.
+
+[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Masthan008/OpenBeat)
+
+</td>
 <td width="50%" valign="top">
 
 ### 🟣 Sentinel — Student OS
@@ -101,6 +157,8 @@ Student productivity platform with AI study tools, the **LaunchPad** job board, 
 <!-- TODO: add repo / demo link -->
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔵 Ripple Chat
@@ -113,8 +171,6 @@ Real-time chat platform with social features, story posts, and Gemini AI integra
 <!-- TODO: add repo / demo link -->
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🟢 Feedzo — Food Delivery Ecosystem
@@ -128,6 +184,8 @@ Real-time chat platform with social features, story posts, and Gemini AI integra
 <!-- TODO: add repo / demo link -->
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🟡 LinkForge
@@ -140,8 +198,6 @@ AI-powered LinkedIn bio and post generator. Uses Groq's low-latency inference wi
 <!-- TODO: add repo / demo link -->
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔴 FlowCRM AI &nbsp;![In Progress](https://img.shields.io/badge/IN%20PROGRESS-f59e0b?style=flat-square)
@@ -152,6 +208,8 @@ AI-powered LinkedIn bio and post generator. Uses Groq's low-latency inference wi
 AI-powered CRM platform built during my internship at Superlink IT Services, with multi-agent workflows.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🟠 UniMind AI &nbsp;![In Progress](https://img.shields.io/badge/IN%20PROGRESS-f59e0b?style=flat-square)
@@ -162,19 +220,20 @@ AI-powered CRM platform built during my internship at Superlink IT Services, wit
 Exam intelligence platform for Indian B.Tech students: personalized prep, past paper analysis, and adaptive quizzes.
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 🩺 MediCore HMS &nbsp;![Planned](https://img.shields.io/badge/PLANNED-64748b?style=flat-square)
+### 🩺 MediCore HMS &nbsp;![Internship](https://img.shields.io/badge/INTERNSHIP%20PROJECT-64748b?style=flat-square)
+![Web](https://img.shields.io/badge/Web-302b63?style=flat-square)
+![Mobile](https://img.shields.io/badge/Mobile-302b63?style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 
-Hospital management SaaS product, planned as part of my work at Superlink IT Services.
+Hospital management SaaS for web and mobile, built at Superlink IT Services, with VPS hosting and Jenkins CI/CD.
 
 </td>
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 📊 `~/stats`
 
@@ -195,7 +254,7 @@ Hospital management SaaS product, planned as part of my work at Superlink IT Ser
 
 <br/><br/>
 
-<!-- Animated contribution snake: needs the GitHub Action described in the setup notes -->
+<!-- Animated contribution snake: needs the workflow in .github/workflows/snake.yml -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Masthan008/Masthan008/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Masthan008/Masthan008/output/github-snake.svg"/>
@@ -208,7 +267,19 @@ Hospital management SaaS product, planned as part of my work at Superlink IT Ser
 
 </div>
 
----
+<details>
+<summary><b>📈 More stats (click to expand)</b></summary>
+<br/>
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api/wakatime?username=Masthan008&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&border_radius=12"/>
+
+<!-- TODO: the WakaTime card only works if you use WakaTime with a public profile; remove it otherwise -->
+
+</div>
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 🧭 `~/experience`
 
@@ -218,7 +289,7 @@ Hospital management SaaS product, planned as part of my work at Superlink IT Ser
 | 📱 Freelance Flutter & Full-Stack Dev | Independent | 2025 – Present |
 | 🎥 Content Creator | PixelMind Studio (@pixelmind.studio) | Ongoing |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 🎓 `~/education`
 
@@ -226,21 +297,24 @@ Hospital management SaaS product, planned as part of my work at Superlink IT Ser
 |---|---|---|
 | B.Tech CSE — Cyber Security | RGMCET, Nandyal | 2025 – Present |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 📚 `~/currently-learning`
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=800&color=38BDAE&center=true&vCenter=true&width=700&height=40&lines=%24+aws+ec2+describe-instances;%24+docker+build+-t+masthan%2Fapp+.;%24+git+push+%26%26+watch+the+pipeline+go+green;%24+python+agent.py+--graph+langgraph" alt="terminal typing"/>
+
 ![AWS](https://img.shields.io/badge/AWS-EC2%20%C2%B7%20IAM%20%C2%B7%20Deployments-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Containers%20%C2%B7%20Images%20%C2%B7%20Kubernetes%20basics-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions%20workflows-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions%20%C2%B7%20Jenkins-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-LangGraph%20%C2%B7%20CrewAI%20%C2%B7%20Agentic%20pipelines-7c3aed?style=for-the-badge)
 ![LLM Eng](https://img.shields.io/badge/LLM%20Engineering-RAG%20%C2%B7%20Vector%20DBs%20%C2%B7%20Prompting-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Cyber Security](https://img.shields.io/badge/Cyber%20Security-B.Tech%20Specialization-dc2626?style=for-the-badge&logo=hackthebox&logoColor=white)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 🎥 `~/content`
 
@@ -252,16 +326,18 @@ I share what I build on Instagram as **PixelMind Studio**: web and app builds, t
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=2&section=header" width="100%"/>
 
 ## 📡 `~/connect`
 
 <div align="center">
 
-**Got a Flutter or full-stack project? Let's build it.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=45&lines=Got+a+Flutter+or+full-stack+project%3F;Need+an+AI+feature+in+your+product%3F;Let's+build+it+together+%F0%9F%A4%9D" alt="CTA typing"/>
+
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Masthan008-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Masthan008)
-[![Instagram](https://img.shields.io/badge/Instagram-@pixelmind.studio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pixelmind.studio)
+[![Instagram](https://img.shields.io/badge/Instagram-@pixelmind.studio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/masthan_008)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/masthan-valli-0b225b321/)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masthanvallibaba009@gmail.com)
 
@@ -273,7 +349,7 @@ I share what I build on Instagram as **PixelMind Studio**: web and app builds, t
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=150&section=footer&animation=twinkling"/>
 
 <div align="center">
 
