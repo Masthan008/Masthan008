@@ -263,6 +263,22 @@ Hospital management SaaS for web and mobile, built at Superlink IT Services, wit
 
 <br/><br/>
 
+<!-- 3D contribution graph -->
+<img src="https://raw.githubusercontent.com/Masthan008/Masthan008/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
+
+<br/><br/>
+
+<!-- Pac-Man -->
+<img src="https://raw.githubusercontent.com/Masthan008/Masthan008/pacman-output/pacman-contribution-graph-dark.svg" width="100%"/>
+
+<br/><br/>
+
+<!-- Isometric calendar and languages -->
+<img src="https://raw.githubusercontent.com/Masthan008/Masthan008/main/metrics.isocalendar.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Masthan008/Masthan008/main/metrics.languages.svg" width="60%"/>
+
+<br/><br/>
+
 <img src="https://github-profile-trophy.vercel.app/?username=Masthan008&theme=nord&no-frame=true&no-bg=true&margin-w=12&row=1&column=7"/>
 
 </div>
@@ -337,7 +353,7 @@ I share what I build on Instagram as **PixelMind Studio**: web and app builds, t
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Masthan008-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Masthan008)
-[![Instagram](https://img.shields.io/badge/Instagram-@pixelmind.studio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/masthan_008)
+[![Instagram](https://img.shields.io/badge/Instagram-@pixelmind.studio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pixelmind.studio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/masthan-valli-0b225b321/)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masthanvallibaba009@gmail.com)
 
